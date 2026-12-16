@@ -1,4 +1,6 @@
-# Evasão no ensino superior — MVP de Análise de Dados e Boas Práticas
+# MVP_Analise_de_Dados
+
+**Tema:** evasão no ensino superior — desempenho no 1º semestre e situação financeira de alunos de graduação em Portugal.
 
 MVP da sprint **Análise de Dados e Boas Práticas** da Pós-graduação em Ciência de Dados e Analytics (PUC-Rio).
 O trabalho faz a análise exploratória e o pré-processamento de uma base de alunos de graduação de uma instituição
@@ -8,7 +10,7 @@ e com a situação financeira, e preparar os dados para uma futura classificaç�
 | | |
 |---|---|
 | **Notebook** | [`MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb`](MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb) |
-| **Abrir no Colab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/insanityz-15/mvp-evasao/blob/main/MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb) |
+| **Abrir no Colab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/insanityz-15/MVP_Analise_de_Dados/blob/main/MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb) |
 | **Autor** | Yuri Ribeiro |
 | **Entrega** | 20/12/2026 |
 
@@ -47,7 +49,7 @@ NumPy 1.26, Matplotlib 3.8, seaborn 0.13 e scikit-learn 1.5 (versões mínimas i
 ## Estrutura do repositório
 
 ```
-mvp-evasao/
+MVP_Analise_de_Dados/
 ├── MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb   # relatório: código, resultados, interpretações e decisões
 ├── data/
 │   └── data.csv                       # base original da UCI (CC BY 4.0)
