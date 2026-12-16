@@ -7,8 +7,8 @@ e com a situação financeira, e preparar os dados para uma futura classificaç�
 
 | | |
 |---|---|
-| **Notebook** | [`MVP_Evasao_Ensino_Superior.ipynb`](MVP_Evasao_Ensino_Superior.ipynb) |
-| **Abrir no Colab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/insanityz-15/mvp-evasao/blob/main/MVP_Evasao_Ensino_Superior.ipynb) |
+| **Notebook** | [`MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb`](MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb) |
+| **Abrir no Colab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/insanityz-15/mvp-evasao/blob/main/MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb) |
 | **Autor** | Yuri Ribeiro |
 | **Entrega** | 20/12/2026 |
 
@@ -48,7 +48,7 @@ NumPy 1.26, Matplotlib 3.8, seaborn 0.13 e scikit-learn 1.5 (versões mínimas i
 
 ```
 mvp-evasao/
-├── MVP_Evasao_Ensino_Superior.ipynb   # relatório: código, resultados, interpretações e decisões
+├── MVP_Analise_de_Dados_Yuri_Ribeiro.ipynb   # relatório: código, resultados, interpretações e decisões
 ├── data/
 │   └── data.csv                       # base original da UCI (CC BY 4.0)
 ├── requirements.txt                   # dependências para execução fora do Colab
