@@ -1,6 +1,6 @@
 # MVP_Analise_de_Dados
 
-**Tema:** evasão no ensino superior — desempenho no 1º semestre e situação financeira de alunos de graduação em Portugal.
+**Tema:** relação entre desempenho acadêmico no 1º semestre, situação financeira e evasão no ensino superior em Portugal.
 
 MVP da sprint **Análise de Dados e Boas Práticas** da Pós-graduação em Ciência de Dados e Analytics (PUC-Rio).
 O trabalho faz a análise exploratória e o pré-processamento de uma base de alunos de graduação de uma instituição
@@ -19,8 +19,8 @@ e com a situação financeira, e preparar os dados para uma futura classificaç�
 Cada linha da base é **um aluno**. O alvo `situacao` indica a situação do aluno ao fim da duração normal do curso:
 *Evadido*, *Matriculado* ou *Graduado*.
 
-- **H1:** alunos que evadiram tiveram desempenho inferior já no 1º semestre (menos unidades aprovadas e mais alunos sem nenhuma aprovação) do que os que se graduaram.
-- **H2:** indicadores financeiros (mensalidades em dia, condição de devedor e bolsa) estão associados a diferenças na proporção de evasão.
+- **H1:** alunos que evadiram tiveram menos unidades curriculares aprovadas no 1º semestre e maior proporção de ausência de aprovação do que os que se graduaram.
+- **H2:** a situação financeira (mensalidades em dia, condição de devedor e bolsa de estudos) está associada a diferenças na proporção de evasão.
 
 ## Dados
 
@@ -72,8 +72,9 @@ MVP_Analise_de_Dados/
 ## Principais resultados
 
 - **Dois problemas de qualidade que não aparecem como `NaN`.** A nota média 0 coincide exatamente com "nenhuma unidade aprovada" (é uma média indefinida, não uma nota). E os 180 alunos sem nenhuma unidade inscrita são todos do curso 171, um registro curricular ausente (75 deles constam como graduados).
-- **H1, sustentada descritivamente.** Mediana de 2 unidades aprovadas no 1º semestre entre evadidos, contra 6 entre graduados. Depois de corrigir o curso 171, 36,7% dos evadidos e 0,1% dos graduados não tiveram nenhuma aprovação.
-- **H2, sustentada descritivamente.** 86,6% dos alunos com mensalidades em atraso evadiram, contra 24,7% dos que estavam em dia. Ressalva: a fonte não informa quando as variáveis financeiras foram registradas.
+- **H1, compatível com os dados.** Mediana de 2 unidades aprovadas no 1º semestre entre evadidos, contra 6 entre graduados. Depois de corrigir o curso 171, 36,7% dos evadidos e 0,1% dos graduados não tiveram nenhuma aprovação.
+- **H2, compatível com os dados.** 86,6% dos alunos com mensalidades em atraso evadiram, contra 24,7% dos que estavam em dia. Ressalva: a fonte não informa quando as variáveis financeiras foram registradas, então a associação não indica causa.
+- **Duas visões de atributos.** A visão retrospectiva usa todas as variáveis; a candidata a alerta após o 1º semestre (`X_alerta_precoce`) exclui o 2º semestre e os indicadores financeiros de temporalidade desconhecida.
 - **Preparação sem vazamento.** Divisão estratificada 80/20 antes de qualquer ajuste. Imputação, padronização e one-hot (com categorias raras agrupadas: 239 → 109 colunas) aprendidos apenas no treino.
 
 ## Referências
