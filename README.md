@@ -84,4 +84,4 @@ MVP_Analise_de_Dados/
 
 ## Uso de IA
 
-O assistente Claude (Anthropic) foi usado como apoio no código e na redação. Os detalhes estão na seção 9 do notebook.
+Foi utilizado um assistente de Inteligência Artificial (IA) como apoio na elaboração deste trabalho. Os detalhes estão na seção 9 do notebook.
